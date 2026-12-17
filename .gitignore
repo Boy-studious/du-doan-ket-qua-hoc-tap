@@ -1,0 +1,27 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Du lieu - nop rieng
+01_du_lieu_tho/*
+!01_du_lieu_tho/README.md
+
+02_du_lieu_sach/*
+!02_du_lieu_sach/README.md
+
+# Ket qua - khong dua len GitHub source
+05_ket_qua/*
+!05_ket_qua/README.md
+
+# File he thong
+.DS_Store
+Thumbs.db
+
+# Thong tin rieng tu
+.env
+.env.*
+!.env.example
